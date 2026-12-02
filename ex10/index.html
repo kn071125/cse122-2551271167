@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ với chúng tôi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="contact-card">
+      <header class="card-header">
+        <h1>Liên hệ với chúng tôi</h1>
+        <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+      </header>
+
+      <form action="#" method="post" class="contact-form">
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullname">Họ và tên</label>
+            <input type="text" id="fullname" name="fullname" value="Nguyễn Văn An">
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" value="an.vn@tlu.edu.vn">
+          </div>
+
+          <div class="field">
+            <label for="phone">Số điện thoại</label>
+            <input type="tel" id="phone" name="phone" value="0987 654 321">
+          </div>
+
+          <div class="field">
+            <label for="subject">Chủ đề</label>
+            <select id="subject" name="subject">
+              <option selected>Hỏi về khoá học</option>
+              <option>Hỏi về lịch học</option>
+              <option>Hỗ trợ kỹ thuật</option>
+              <option>Ý kiến khác</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="message">Nội dung</label>
+            <textarea id="message" name="message" rows="5">Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ.</textarea>
+          </div>
+
+          <div class="field full options">
+            <label class="checkbox">
+              <input type="checkbox" id="copy" name="copy" checked>
+              Gửi bản sao câu trả lời đến email của tôi
+            </label>
+          </div>
+
+          <div class="field full actions">
+            <button type="submit" class="btn primary">Gửi liên hệ</button>
+            <button type="reset" class="btn secondary">Nhập lại</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
