@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  background: #ededed;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: #222;
+}
+
+.panel {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+  margin: 0;
+  padding: 9px 10px;
+  background: #a30d24;
+  color: #fff;
+  font-size: 16px;
+  text-align: center;
+}
+
+.dai-phu {
+  margin: 0;
+  padding: 6px 10px;
+  background: #f7d9e2;
+  color: #b5122e;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  padding: 26px 0 34px;
+}
+
+.divider {
+  background: #e0a0b0;
+}
+
+.col-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 22px 0 36px;
+}
+
+.col-right {
+  padding: 0 36px 0 16px;
+}
+
+.section-title {
+  margin: 0 0 6px;
+  color: #b5122e;
+  font-size: 12.5px;
+}
+
+.block ul {
+  margin: 0 0 14px;
+  padding-left: 22px;
+  line-height: 1.55;
+}
+
+.block li {
+  margin: 3px 0;
+}
+
+.product {
+  float: right;
+  width: 120px;
+  height: auto;
+  margin: -18px 0 6px 12px;
+}
+
+@media (max-width: 640px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .col-left {
+    justify-content: flex-start;
+    padding: 0 22px;
+  }
+
+  .col-right {
+    padding: 22px 22px 0;
+  }
+
+  header h1 {
+    font-size: 14px;
+  }
+}
