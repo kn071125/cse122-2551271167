@@ -1,12 +1,11 @@
 :root {
-  --page-bg: #f8f2dd;
-  --card-bg: #fffcf1;
-  --card-border: #d8d0b8;
-  --title-color: #d61f2c;
-  --title-band: #f8c9d8;
-  --blue: #1a56b0;
-  --red: #cc1f1f;
-  --rule: #9fc6e8;
+  --page-bg: #f6f1df;
+  --card-bg: #fffde7;
+  --card-border: #9e9e9e;
+  --title-color: #d40000;
+  --title-band: #ffd9e6;
+  --blue: #0033cc;
+  --red: #d40000;
 }
 
 * {
@@ -25,18 +24,25 @@ body {
   background-color: var(--page-bg);
 }
 
+.page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
 .poem {
   width: 100%;
   max-width: 640px;
-  padding: 36px 32px 40px;
+  padding: 24px;
   text-align: center;
   background-color: var(--card-bg);
   border: 1px solid var(--card-border);
 }
 
 .poem h1 {
-  padding: 10px 0;
-  font-size: 34px;
+  margin: 0 0 20px;
+  padding: 6px 0;
+  font-size: 26px;
   letter-spacing: 1px;
   color: var(--title-color);
   background-color: var(--title-band);
@@ -45,7 +51,7 @@ body {
 .stanza {
   font-size: 17px;
   font-style: italic;
-  line-height: 1.9;
+  line-height: 1.7;
 }
 
 .stanza-blue {
@@ -57,19 +63,19 @@ body {
 }
 
 .poem hr {
-  width: 64%;
+  width: 55%;
   margin: 18px auto;
   border: none;
-  border-top: 1px solid var(--rule);
+  border-top: 1px solid var(--blue);
 }
 
 @media (max-width: 520px) {
   .poem {
-    padding: 24px 18px 28px;
+    padding: 18px 14px;
   }
 
   .poem h1 {
-    font-size: 26px;
+    font-size: 22px;
   }
 
   .stanza {
