@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phòng thí nghiệm hiệu ứng ảnh</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="lab">
+    <div class="khung-anh">
+      <figure class="stage">
+        <img id="photo" class="photo fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
+        <figcaption class="art-title">Special For You</figcaption>
+      </figure>
+
+      <div class="thanh-nut">
+        <button type="button" class="active" data-fx="gray">Gray</button>
+        <button type="button" data-fx="xray">Xray</button>
+        <button type="button" data-fx="invert">Invert</button>
+        <button type="button" data-fx="fliph">FlipH</button>
+        <button type="button" data-fx="flipv">FlipV</button>
+        <button type="button" data-fx="glow">Glow</button>
+        <button type="button" data-fx="shadow">Shadow</button>
+        <button type="button" data-fx="boldshadow">Bold Shadow</button>
+        <button type="button" data-fx="dropshadow">DropShadow</button>
+        <button type="button" data-fx="blur">Blur</button>
+        <button type="button" data-fx="wave">Wave</button>
+        <button type="button" data-fx="mask">Mask</button>
+        <button type="button" data-fx="alpha">Alpha</button>
+      </div>
+    </div>
+  </main>
+
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="song">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="1" seed="3" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <script>
+    const photo = document.getElementById('photo');
+    const buttons = document.querySelectorAll('.thanh-nut button');
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelector('.thanh-nut .active').classList.remove('active');
+        btn.classList.add('active');
+        photo.className = 'photo fx-' + btn.dataset.fx;
+      });
+    });
+  </script>
+</body>
+</html>
