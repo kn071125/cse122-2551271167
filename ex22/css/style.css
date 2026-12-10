@@ -1,0 +1,131 @@
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.khung {
+  max-width: 860px;
+  margin: 0 auto;
+  border: 1px solid var(--vien);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.35s ease;
+}
+
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--vien);
+  transition: border-color 0.35s ease;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.cong-gat {
+  position: relative;
+  flex: none;
+  width: 64px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--vien);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cong-gat:has(input:checked) {
+  background: var(--nhan);
+}
+
+.cong-gat input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.cham-tron {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.cong-gat input:checked + .cham-tron {
+  transform: translateX(32px);
+}
+
+.noi-dung {
+  display: grid;
+  gap: 14px;
+  padding: 24px;
+}
+
+.the {
+  padding: 16px 20px;
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  background: var(--the);
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.the h2 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--nhan);
+  transition: color 0.35s ease;
+}
+
+.the p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.the code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+}
+
+.chan-trang {
+  padding: 0 24px 20px;
+  font-size: 13px;
+  opacity: 0.7;
+}
