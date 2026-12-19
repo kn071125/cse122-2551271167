@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 36px 16px;
+  background: #f6f2ea url("../images/Nen.gif") repeat;
+  color: #1f2937;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 22px 22px 24px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+  text-align: center;
+}
+
+.tolich {
+  padding: 18px 10px;
+  background: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+.nam {
+  color: #c62828;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.thang {
+  color: #1565c0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.ngay {
+  color: #c62828;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.thu {
+  color: #1565c0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.chao {
+  margin: 16px 0;
+  color: #c62828;
+  font-size: 17px;
+  font-style: italic;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#formlich {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 10px;
+  border: 2px solid #1565c0;
+  border-radius: 8px;
+}
+
+.nhom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.nhom label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.nhom input {
+  width: 58px;
+  padding: 5px 4px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 14px;
+  text-align: center;
+  font-family: inherit;
+}
+
+.nhom input:focus {
+  outline: 2px solid #1565c0;
+  outline-offset: 1px;
+}
+
+.nut-in {
+  align-self: center;
+  margin-top: 18px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #607d8b;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nut-in:hover {
+  background: #4b6470;
+}
